@@ -1,0 +1,29 @@
+<!-- Generated automatically from an XML file of the same name.
+     © Stephen J. Sangwine and Nicolas Le Bihan, 2008-2024.
+--><html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   <title>vpa :: Functions (Quaternion Toolbox Function Reference)
+</title><link rel="stylesheet" href="qtfmstyle.css" type="text/css"></head><body><h1>Quaternion Function Reference</h1><h2>vpa</h2>
+<p>Variable precision arithmetic<br>(Quaternion and octonion overloadings of standard MATLAB&reg; function)
+</p>
+<h2>Syntax</h2><p><tt>y = vpa(x, d)</tt></p>
+<h2>Description</h2>
+<p>
+    <tt>vpa</tt> overloads the MATLAB&reg; Symbolic Toolbox function <tt>vpa</tt>
+    for quaternions and octonions. It will work only if the Symbolic Toolbox is
+    installed (this is detected, and an error will be raised if the toolbox
+    is not found).
+</p>
+<p>
+This function converts a quaternion or octonion with numeric components (and
+    logical components) to a symbolic quaternion using a default 32 digits
+    of precision. <tt>d</tt> if specified sets the number of digits.
+</p>
+    <p>
+To convert a variable precision quaternion or octonion back to numeric form
+        use <tt>cast(x, 'double')</tt>, substituting the appropriate
+        type if double precision is not what is wanted.
+    </p>
+
+<h2>See Also</h2>QTFM function: <a href="cast.html">cast</a><br>MATLAB&reg; function: <a href="matlab:doc vpa">vpa</a><br>
+<h4>&copy; 2008-2024 Stephen J. Sangwine and Nicolas Le Bihan</h4><p><a href="license.html">License terms.</a></p></body></html>

@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE function SYSTEM "qtfmfunction.dtd">
+<function name = "geniso/isogen/verify_basis" overload = "false">
+<short>Matrix representation of (bi)quaternion matrix</short>
+<syntax>C = geniso(A, basis, block)</syntax>
+<long>
+<para>
+<code>geniso</code> computes a matrix representation of a (bi)quaternion or
+(bi)quaternion matrix, using a basis consisting of four matrices, which may
+be real or complex. The function <code>isogen</code> computes the inverse,
+using the same second and third parameters, if supplied. Either or both of
+<code>basis</code> and <code>block</code> may be omitted and a default
+supplied within the function.
+</para>
+<para>
+    These functions provide similar functionality to <code>adjoint</code>,
+    but unlike <code>adjoint</code>, they permit a user-specified basis.
+    Their coding is also much more general, being based on Kronecker
+    products rather than <italic>ad-hoc</italic> methods.
+</para>
+<para>
+    The layout of the matrix returned by <code>geniso</code> has two variants.
+    If <code>block</code> is <code>true</code> each quaternion is represented
+    by a contiguous block in the result (that is, the result is a block matrix
+    with each block representing one quaternion - the ordering of the blocks
+    naturally matches the ordering of the quaternions in the input matrix).
+    This is the default.
+    Conversely, when <code>block</code> is <code>false</code>, the layout is
+    such that the matrix partitions into four parts, and the parts contain
+    the scalar, x, y, and z, components of the quaternions, in the same order
+    in which they appear in the original matrix. This is slightly more complicated
+    in the case of biquaternion input matrices but can be easily studied from
+    an example.
+</para>
+    <para>
+        The function <code>[tf, message] = verify_basis(basis)</code> tests
+        whether its input is a valid quaternion basis. Both <code>geniso</code>
+        and <code>isogen</code> call this function to check the basis, but
+        it may also be used to check a user-constructed basis. The input
+        basis must be a cell array containing four elements. The elements
+        will normally be square matrices, all of the same size, real or complex.
+        Taken in order, they represent the identity element, and the quaternion
+        values <bold>i, j, k</bold>. The function verifies that these four
+        matrices satisfy the Hamilton identities: 
+        <italic><bold>i</bold>^2=<bold>j</bold>^2=<bold>k</bold>^2=<bold>ijk</bold>=-1</italic>
+        The first result will be <code>true</code> if the identities are
+        satisfied (and in this case the message will be an empty string).
+        Otherwise, the first result will be false, and the message will
+        explain why.
+    </para>
+</long>
+<examples>
+Here we show a simple output using a small random quaternion matrix.
+<precode>
+>> A = randq(2)
+
+A =  2x2 quaternion array
+
+>> B = geniso(A)
+
+B = -0.3181 - 0.8706i   0.2381 + 0.2900i   0.9194 - 0.1954i  -0.2980 + 0.1664i
+    -0.2381 + 0.2900i  -0.3181 + 0.8706i   0.2980 + 0.1664i   0.9194 + 0.1954i
+     0.1766 - 0.9287i   0.2083 - 0.2511i  -0.0854 - 0.9394i   0.1756 + 0.2816i
+    -0.2083 - 0.2511i   0.1766 + 0.9287i  -0.1756 + 0.2816i  -0.0854 + 0.9394i
+
+>> C = isogen(B)
+
+C =  2x2 quaternion array
+>> show(A - C)
+ 
+S =  0     0
+     0     0
+
+X =  0     0
+     0     0
+
+(and similarly for Y and Z).
+</precode>
+In the example below, the verification function first shows that the basis
+    is valid, while in the second example, the basis fails one of the tests
+    (because <code>qj</code> and <code>qk</code> are interchanged, and therefore
+    the basis does not satisfy <bold>ijk</bold><italic>=-1</italic>.
+<precode>
+>> basis = {[1 0; 0 1], [1i 0; 0 -1i], [0 1; -1 0], [0 1i; 1i 0]}
+
+basis = 1×4 cell array
+
+    {2×2 double}    {2×2 double}    {2×2 double}    {2×2 double}
+
+>> verify_basis(basis)
+
+ans = logical 1
+
+>> basis = {q1, qi, qk, qj}
+
+basis = 1×4 cell array
+
+    {1×1 quaternion}    {1×1 quaternion}    {1×1 quaternion}    {1×1 quaternion}
+
+>> [tf, mesg] = verify_basis(basis)
+
+tf = logical 0
+
+mesg = 'Elements 2:4 of basis do not obey ijk = -1.'
+</precode>
+</examples>
+<seealso>
+<qtfmfun name = "adjoint"/>
+</seealso>
+<references>
+    <reference>
+    See the QTFM function help for <code>adjoint</code>. There are many places
+    in the literature where matrix representations of quaternions have been
+    explained. But most do not explain how the layout of the isomorphic
+    matrix is determined. The Kronecker product is the
+    key to this pair of functions, and the following paper, about Clifford
+    algebras was key to understanding this. The other paper referenced, by
+    Yongge Tian, also provided some insight, but does not mention how to compute
+    the representation using Kronecker products.
+    </reference>
+<reference>
+Martin Roelfs and Steven De Keninck,
+'Graded Symmetry Groups: Plane and Simple',
+arXiv:2107.03771, 8 July 2021.
+</reference>
+<reference>
+Yongge Tian, 'Matrix Theory over the Complex Quaternion Algebra',
+    arXiv:math.RA/0004005, 1 April 2000.
+</reference>
+</references>
+</function>
+
+<!--$Id: geniso.xml 1183 2023-10-17 18:29:04Z sangwine $-->

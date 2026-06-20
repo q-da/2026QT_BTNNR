@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE function SYSTEM "qtfmfunction.dtd">
+<function name = "vpa" overload = "both">
+<short>Variable precision arithmetic</short>
+<syntax>y = vpa(x, d)</syntax>
+<long>
+<para>
+    <code>vpa</code> overloads the &matlab; Symbolic Toolbox function <code>vpa</code>
+    for quaternions and octonions. It will work only if the Symbolic Toolbox is
+    installed (this is detected, and an error will be raised if the toolbox
+    is not found).
+</para>
+<para>
+This function converts a quaternion or octonion with numeric components (and
+    logical components) to a symbolic quaternion using a default 32 digits
+    of precision. <code>d</code> if specified sets the number of digits.
+</para>
+    <para>
+To convert a variable precision quaternion or octonion back to numeric form
+        use <code>cast(x, 'double')</code>, substituting the appropriate
+        type if double precision is not what is wanted.
+    </para>
+</long>
+<seealso>
+<matlabfun name = "vpa"/>
+<qtfmfun name = "cast"/>
+</seealso>
+</function>
+
+<!--$Id: vpa.xml 1186 2023-10-24 17:11:50Z sangwine $-->
