@@ -1,0 +1,38 @@
+<!-- Generated automatically from an XML file of the same name.
+     © Stephen J. Sangwine and Nicolas Le Bihan, 2008-2024.
+--><html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   <title>num2str :: Functions (Quaternion Toolbox Function Reference)
+</title><link rel="stylesheet" href="qtfmstyle.css" type="text/css"></head><body><h1>Quaternion Function Reference</h1><h2>num2str</h2>
+<p>Convert quaternion/octonion to character array.<br>(Quaternion and octonion overloadings of standard MATLAB&reg; function)
+</p>
+<h2>Syntax</h2><p><tt>str = num2str(q, fmt)</tt></p>
+<h2>Description</h2>
+<p>
+<tt>num2str</tt> converts a quaternion/octonion to a character array
+representing the quaternion/octonion value. It overloads the MATLAB&reg;
+function of the same name, with similar semantics. The second parameter
+may be a format or a precision, as in the corresponding MATLAB&reg; function.
+</p>
+<p>
+The quaternion/octonion input must be numeric or logical. In particular,
+symbolic values are not accepted. This behaviour matches that of the MATLAB&reg;
+    function. (For symbolic quaternions/octonions, the <tt>char</tt> function
+    provides a conversion to a character array.)
+Unlike the corresponding MATLAB&reg; function, the input cannot be an array of
+quaternions/octonions. This limitation may be removed in a later release.
+</p>
+
+<h2>Examples</h2>
+<pre>
+&gt;&gt; str = num2str(randq)
+
+str = '0.34468 + 0.80779 * I - 0.47536 * J + 0.051965 * K'
+
+&gt;&gt; class(str)
+
+ans = 'char'
+</pre>
+
+<h2>See Also</h2>QTFM function: <a href="char.html">char</a><br>MATLAB&reg; functions: <a href="matlab:doc num2str">num2str</a>, <a href="matlab:doc char">char</a><br>
+<h4>&copy; 2008-2024 Stephen J. Sangwine and Nicolas Le Bihan</h4><p><a href="license.html">License terms.</a></p></body></html>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE function SYSTEM "qtfmfunction.dtd">
+<function name = "char" overload = "both">
+<short>Create character array (string).</short>
+<syntax>str = char(q)</syntax>
+<long>
+<para>
+<code>char(q)</code> returns a character string representation of the
+quaternion <code>q</code>, which must be a scalar with symbolic (not
+    numeric) components. For quaternions with numeric components use
+    <code>num2str</code>.
+</para>
+</long>
+<examples>
+<precode>
+>> syms a b c d
+>> q = a + b * qi + sqrt(c) + qj;
+>> char(q)
+
+ans = ' (a + c^(1/2)) + b * I + 1 * J + 0 * K'
+</precode>
+</examples>
+<seealso>
+<matlabfun name = "char"/>
+<qtfmfun name = "disp"/>
+<qtfmfun name = "display"/>
+<qtfmfun name = "num2str"/>
+</seealso>
+</function>
+
+<!--$Id: char.xml 1192 2024-02-29 16:52:47Z sangwine $-->

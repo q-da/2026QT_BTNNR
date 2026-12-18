@@ -1,0 +1,175 @@
+--------------------------------------------------------------
+                Quaternion toolbox for Matlab
+                http://qtfm.sourceforge.net/
+       Mailing list: qtfm-announce@lists.sourceforge.net
+--------------------------------------------------------------
+Copyright © 2005-2024 Stephen J. Sangwine & Nicolas Le Bihan
+Email: sangwine@users.sourceforge.net
+       nicolas.le-bihan@gipsa-lab.inpg.fr
+--------------------------------------------------------------
+
+                     Release Notes
+
+Version 3.6  29 February 2024
+
+Two new functions GENISO and ISOGEN have been implemented. These compute a
+matrix representation of a quaternion (array), using a systematic method
+based on a basis, which may be user-specified. The new functions partly
+duplicate the ADJOINT/UNADJOINT functions which use more ad-hoc methods but
+most importantly permit a much wider range of bases to be used. The default
+basis uses Pauli matrices (2-by-2 complex matrices, giving a complex matrix
+representation of quaternions).
+
+The ADJOINT and UNADJOINT functions now support the 'block' parameter for
+'quaternion' adjoints. This brings the quaternion case into line with the
+'real' and 'complex' cases. Additional tests have been added for this case.
+
+The SVD and SVDJ functions will now compute a result for a biquaternion
+matrix, using the 'quaternion' adjoint, based on the work of Le Bihan,
+Miron and Mars in 2007. The test code for the SVD function has been
+extended to include tests on biquaternion matrices.
+
+The VPA (variable precision arithmetic) function (MATLAB Symbolic Toolbox)
+has been overloaded for quaternions and octonions. This allows a calculation
+to be performed with arbitrary numbers of digits (very useful to check out
+a calculation done with double floating point arithmetic, in order to
+quantify the error). VPA will only work of course if the Symbolic Toolbox
+is installed (this is checked and an error is raised if it isn't).
+
+The NORMQ and NORMO functions have been re-written to use Kahan summation.
+This reduces errors in the accumulation of the squared components, which is
+particularly significant with complex quaternions and octonions.
+
+The display of single quaternion and octonion values now more or less
+respects the MATLAB display format as set by the MATLAB FORMAT command.
+This means that values can be shown in long format, hexadecimal, and in
+scientific notation (strictly speaking the four components of a quaternion,
+or the eight components of an octonion are shown in these formats).
+(The + and rational formats are not yet supported, but they work for arrays
+because the MATLAB display function is used for the components.)
+
+The MATLAB NUM2STR function has been overloaded for both quaternions and
+octonions. The CHAR function now handles only symbolic quaternions, and
+outputs an error message if given anything else. Like the MATLAB NUM2STR,
+the new function works only for numeric quaternions (including quaternions
+with logical elements, just like the MATLAB function). This new function is
+used by DISP when displaying a single quaternion value. It cannot handle
+arrays of quaternions or octonions, unlike the MATLAB function.
+
+A small change has been made to the ISNILPOTENT function's handling of the
+symbolic case, to use isAlways rather then EVAL (this follows MATHWORKS
+advice to avoid EVAL, which caused an error in EVALIN due to symbolic
+variables from the base workspace not being visible).
+
+The test code now outputs only a brief message for each warning,
+suppressing the stack backtrace that was previously output by default.
+
+Version 3.5 10 October 2023
+
+The quaternion BLKDIAG function has been removed from the toolbox, as the
+MATLAB function of the same name now works for quaternions (and octonions),
+hence there is no need for an overloaded quaternion function. (This does
+assume a recent version of MATLAB - unfortunately we don't know in which
+version of MATLAB the BLKDIAG function started working for quaternions.)
+
+The MATLAB POLY function has been overloaded for Hermitian quaternion
+matrices. The new function computes the characteristic polynomial of a
+given matrix, the roots of which are the eigenvalues of the matrix as
+already computed by EIG. For non-Hermitian matrices the existing ADJOINT
+function and the MATLAB POLY function will compute a characteristic
+polynomial of order one greater.
+
+The quaternion MPOWER function now handles arbitrary integer powers using
+an efficient repeated squaring algorithm.
+
+The SVD function now supports the outputForm parameter as per the Matlab
+SVD function.
+
+The Matlab PINV function no longer works with quaternion matrices from
+Matlab release R2023b, because of the use of Matlab built-in undocumented
+functions which cannot handle quaternions. A new QTFM function PINV has
+been implemented to overload the Matlab function. 
+
+Version 3.4 21 November 2022
+
+Six new functions have been added for computing two-sided quaternion FFTs.
+These are FFT2DS, QFFT2DS, QDTF2DS, and their inverses (prefixed with I).
+Test code has been added for these new functions.
+
+Version 3.3 14 October 2022
+
+New functions SUBS and SOLVE have been added, overloading the Symbolic
+Toolbox functions of the same names. An example script has been added to
+demonstrate the capability of SOLVE and SUBS on the quaternion Sylvester
+equation.
+
+Version 3.2 8 September 2022
+
+The function DISPLAY has been removed from the toolbox. According to
+current Mathworks advice (Code Analyzer) it should not be overloaded.
+Removing it means that the built-in DISPLAY function is called when needed,
+and this then calls the overloaded quaternion or octonion DISP function as
+appropriate.
+
+The functions ISDIVISOR and ISNILPOTENT now work for symbolic quaternions
+and octonions.
+
+A bug in the pivoting code in the LU decomposition has been fixed. The
+candidate pivot values were wrongly taken from the diagonal below and
+including A(j,j) rather than from the column below and including A(j,j).
+Fixing this bug has resolved an issue in the test code, which manifested as
+failures with complex octonion matrices, but could in fact have affected
+any quaternion or octonion matrix. The bug came to light when working on
+the Clifford Toolbox for MATLAB with algebras of large dimension (because
+this increased the chance of a large out of tolerance error in the test
+code). Since the LU code is common to this toolbox and the complex octonion
+case was a known problem, it was possible to work out where the problem was
+occurring.
+
+The quaternion INV function has been modified to recover from Infs or NaNs
+in intermediate results, by attempting to use adjoint matrices (isomorphic
+real or complex matrices). If this works, a correct result will now be
+returned, otherwise the result will, as before, still contain Infs or Nans.
+A test case has been added to the test code.
+
+Version 3.1  31 August 2021
+
+With this release, we have extended the symbolic capability to octonions.
+However, this should be regarded as experimental at this stage.
+ 
+Some incremental improvements have been made to the quaternion symbolic
+capability to improve output. The handling of undefined axis values has
+been centralised in a new private function in order to permit functions
+that have to handle undefined axis to work with symbolic arguments.
+
+New symbolic functions implemented: sym.
+
+Version 3.0  20 July 2020
+
+The toolbox now supports some symbolic computation with quaternions,
+provided that the MATLAB Symbolic Math Toolbox is installed (if it isn't
+the numeric functionality of QTFM should not be affected, but obviously
+the symbolic functions won't work). Test code is provided, but it will run
+only if the Symbolic Math Toolbox is detected (after the numeric tests have
+completed). Symbolic computation with octonions is not implemented in this
+release, but is intended to be provided in a later release. An example
+script is included in the /examples directory. See also the help
+documentation and the test code, which carries out some theorem proving
+tests that exercise the symbolic code in a non-trivial way.
+
+The sylvester function, introduced in QTFM 2.5, has been re-coded to use a
+direct quaternion algorithm by Janovska and Opfer.
+
+The function arrayfun is now implemented (overloading of standard Matlab
+function). It operates by a fairly crude method of iterating over the array
+elements and is therefore not expected to be fast.
+
+All source code files should now be in UTF-8 encoding (this is now the
+standard file encoding for MATLAB .m files).
+
+
+(For earlier release notes see version 2.8 which was the version preceding
+version 3.0, or see earlier versions of this file in the Sourceforge SVN
+repository - or the CVS repository for very old versions.)
+
+$Id: Release_notes.txt 1195 2024-02-29 16:58:44Z sangwine $

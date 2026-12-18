@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE function SYSTEM "qtfmfunction.dtd">
+<function name = "svd" overload = "true">
+<short>Singular value decomposition</short>
+<syntax>[U,S,V] = svd(X, econ, outputForm)</syntax>
+<long>
+<para>
+<code>svd</code> computes the quaternion singular value decomposition. This
+decomposition generalises from the case of real and complex matrices. The
+singular values are real (even in the case of a complex quaternion matrix),
+and the singular vectors are quaternion-valued.
+Thus <code>U</code> and <code>V</code> are unitary quaternion matrices, and
+<code>S</code> is a real diagonal matrix.
+</para>
+<para>
+    The <code>econ</code> and <code>outputForm</code> parameters have the
+    same meaning as in the overloaded &matlab; function.
+</para>
+    <para>
+    In the case of quaternion matrices with complex coefficients (also known
+    as biquaternions), the method used, due to Le Bihan, Miron and Mars (see
+    reference below) employs a quaternion adjoint matrix with double the size
+    of the input matrix in each dimension. This means the outputs have double
+    the size of those that would be produced from a real quaternion matrix
+    of the same size.
+    The adjoint matrix is computed using the call:
+    <code>adjoint(A, 'quaternion')</code>. Of course, the user may also
+    convert the input in this way before calling <code>svd</code> in order
+    to have full control over the adjoint format (there are two possible
+    layouts, for which see the documentation for the QTFM adjoint function).
+</para>
+</long>
+<examples>Construct a matrix at random, decompose it, and show that the
+matrix can be reconstructed from the decomposition, to within rounding
+error:
+<precode>
+>> q = randq(4)
+ 
+q = 4x4 quaternion array
+ 
+>> [U, S, V] = svd(q)
+ 
+U = 4x4 quaternion array
+ 
+S =
+
+    3.0473         0         0         0
+         0    2.1201         0         0
+         0         0    1.3996         0
+         0         0         0    0.5104
+
+V = 4x4 quaternion array
+ 
+>> U * S * V' - q
+ 
+ans = 4x4 quaternion array
+ 
+>> max(max(abs(ans)))
+
+ans = 1.8660e-15
+</precode>
+</examples>
+<seealso>
+<matlabfun name = "svd"/>
+<qtfmfun name = "svdj"/>
+</seealso>
+<references>
+<reference>F. Z. Zhang,
+'Quaternions and Matrices of Quaternions',
+<italic>Linear Algebra and its Applications</italic>,
+<bold>251</bold>, January 1997, 21-57.
+<doi>10.1016/0024-3795(95)00543-9</doi>
+</reference>
+<reference>S. J. Sangwine and N. Le Bihan,
+'Quaternion Singular Value Decomposition based on Bidiagonalization
+to a Real or Complex Matrix using Quaternion Householder Transformations',
+<italic>Applied Mathematics and Computation</italic>,
+<bold>182</bold> (1), 1 November 2006, 727-738.
+<doi>10.1016/j.amc.2006.04.032</doi>.
+</reference>
+<reference>S. J. Sangwine and N. Le Bihan,
+'Quaternion Singular Value Decomposition based on Bidiagonalization
+to a Real Matrix using Quaternion Householder Transformations',
+arXiv:math.NA/0603251, 10 March 2006.
+Available at <www>http://www.arxiv.org/</www>.
+</reference>
+    <reference>
+    Nicolas Le Bihan, Sebastian Miron and Jerome Mars,
+    'MUSIC Algorithm for Vector-Sensors Array using Biquaternions',
+    IEEE Transactions on Signal Processing, <bold>55</bold>(9),
+    September 2007, 4523-4533. DOI:10.1109/TSP.2007.896067.
+</reference>
+</references>
+</function>
+
+<!--$Id: svd.xml 1185 2023-10-20 09:24:48Z sangwine $-->

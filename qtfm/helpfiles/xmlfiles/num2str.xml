@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE function SYSTEM "qtfmfunction.dtd">
+<function name = "num2str" overload = "both">
+<short>Convert quaternion/octonion to character array.</short>
+<syntax>str = num2str(q, fmt)</syntax>
+<long>
+<para>
+<code>num2str</code> converts a quaternion/octonion to a character array
+representing the quaternion/octonion value. It overloads the &matlab;
+function of the same name, with similar semantics. The second parameter
+may be a format or a precision, as in the corresponding &matlab; function.
+</para>
+<para>
+The quaternion/octonion input must be numeric or logical. In particular,
+symbolic values are not accepted. This behaviour matches that of the &matlab;
+    function. (For symbolic quaternions/octonions, the <code>char</code> function
+    provides a conversion to a character array.)
+Unlike the corresponding &matlab; function, the input cannot be an array of
+quaternions/octonions. This limitation may be removed in a later release.
+</para>
+</long>
+<examples>
+<precode>
+>> str = num2str(randq)
+
+str = '0.34468 + 0.80779 * I - 0.47536 * J + 0.051965 * K'
+
+>> class(str)
+
+ans = 'char'
+</precode>
+</examples>
+<seealso>
+<matlabfun name = "num2str"/>
+<matlabfun name = "char"/>
+<qtfmfun name = "char"/>
+</seealso>
+</function>
+
+<!--$Id: num2str.xml 1192 2024-02-29 16:52:47Z sangwine $-->
