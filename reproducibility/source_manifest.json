@@ -1,0 +1,233 @@
+[
+  {
+    "file": "src/qt_complete_fast.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_complete_fast.m",
+    "source_sha256": "1659c82aad993af059ded3b51700997b1b3e7bca1b0a3f33abf0d4a95130ea00",
+    "packaged_sha256": "1659c82aad993af059ded3b51700997b1b3e7bca1b0a3f33abf0d4a95130ea00",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_fast_basis.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_fast_basis.m",
+    "source_sha256": "63fc3c4cc89e07526e85a56cab1f14670e65c2642044f9f7289f80dfa622e883",
+    "packaged_sha256": "63fc3c4cc89e07526e85a56cab1f14670e65c2642044f9f7289f80dfa622e883",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_fast_unbasis.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_fast_unbasis.m",
+    "source_sha256": "dc9d38c02cc886747570cffe7bcbdc091db2521f37c911ce87fedf6e144e115f",
+    "packaged_sha256": "dc9d38c02cc886747570cffe7bcbdc091db2521f37c911ce87fedf6e144e115f",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_fast_spectra.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_fast_spectra.m",
+    "source_sha256": "ee204ee097d8d87fca6d1716dd3ca59bfbb234a0bfd0b92d4ac8be8325c698e5",
+    "packaged_sha256": "ee204ee097d8d87fca6d1716dd3ca59bfbb234a0bfd0b92d4ac8be8325c698e5",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_fast_spectra_adaptive.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_fast_spectra_adaptive.m",
+    "source_sha256": "25ffaa4e492d0691632fe10e572b2569de21bf556a708f319804e1492dd344e3",
+    "packaged_sha256": "25ffaa4e492d0691632fe10e572b2569de21bf556a708f319804e1492dd344e3",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_fast_spectra_gram.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/optimization_tables6_9_20261214/src/qt_fast_spectra_gram.m",
+    "source_sha256": "a7300264f837749b243fc88004e875d14de57fa7da6b0e106aa2aae839938ef1",
+    "packaged_sha256": "a7300264f837749b243fc88004e875d14de57fa7da6b0e106aa2aae839938ef1",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_complete.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_complete.m",
+    "source_sha256": "fb6d6858835af1bacd1bade205d4e9e9e36315e53709657782b7bf1ffb6783a0",
+    "packaged_sha256": "fb6d6858835af1bacd1bade205d4e9e9e36315e53709657782b7bf1ffb6783a0",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_block_ops.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_block_ops.m",
+    "source_sha256": "799cd2d14fedeeb5dfb5e2067701dc1b288b3a000bbcc068223cb5d723fcf008",
+    "packaged_sha256": "799cd2d14fedeeb5dfb5e2067701dc1b288b3a000bbcc068223cb5d723fcf008",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_threshold_matrix.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_threshold_matrix.m",
+    "source_sha256": "d3994f7b4b741ddade26eec48473d5e18014e198329ad225a5e423be6300ccd7",
+    "packaged_sha256": "d3994f7b4b741ddade26eec48473d5e18014e198329ad225a5e423be6300ccd7",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_config.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_config.m",
+    "source_sha256": "9442d712719dbf29660ad1d94bd8a059b316eadec12b77a30f73153c457f6fe2",
+    "packaged_sha256": "9442d712719dbf29660ad1d94bd8a059b316eadec12b77a30f73153c457f6fe2",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_read_video.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_read_video.m",
+    "source_sha256": "aeed2f5c1c0fe67d3a7b1e3e7484b530d34b0b6539583630a1d1872641ea3d69",
+    "packaged_sha256": "aeed2f5c1c0fe67d3a7b1e3e7484b530d34b0b6539583630a1d1872641ea3d69",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_read_coil.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_read_coil.m",
+    "source_sha256": "fe025de60931da89811531769d764ca23fa2735eb96770ead3236949d3039a83",
+    "packaged_sha256": "fe025de60931da89811531769d764ca23fa2735eb96770ead3236949d3039a83",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "src/qt_export_figures.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/src/qt_export_figures.m",
+    "source_sha256": "122d54f1057321aa0f8a472546d88714fbcf9280d66dd95435e3ff4d538a885d",
+    "packaged_sha256": "e235c80561f59984af4b9a6a63773374ad71237670a18a5855d4e3c421ea1d68",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "src/qt_metrics_rgb.m",
+    "source": "QT_BTNNR_table3_timing_20261217/src/qt_metrics_rgb.m",
+    "source_sha256": "1050888d646cc96cdfb51db4f41735509e5ad48b2eca8d5c6f17c463ba117278",
+    "packaged_sha256": "9f937fb660480f9eb9c76633ee6728c64df774d1dd9399db3b37b2daa24d0f83",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "third_party/fsim/FeatureSIM.m",
+    "source": "QT_BTNNR_jointblock_rerun_20261211/third_party/FeatureSIM.m",
+    "source_sha256": "4b23dc2881c71dfa996e40fd84b9b946f3934b36ecfb3ee4dfbafa5505bcbba9",
+    "packaged_sha256": "4b23dc2881c71dfa996e40fd84b9b946f3934b36ecfb3ee4dfbafa5505bcbba9",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "reproducibility/coil_SR30_split.mat",
+    "source": "QT_BTNNR_coil_parameter_search_20261217/rate_validation/SR30/validation_split.mat",
+    "source_sha256": "8d803a0002f4e827e08163a3f3298572ef912e54575a8071a36d843e19e073fe",
+    "packaged_sha256": "8d803a0002f4e827e08163a3f3298572ef912e54575a8071a36d843e19e073fe",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "reproducibility/coil_SR40_split.mat",
+    "source": "QT_BTNNR_coil_parameter_search_20261217/rate_validation/SR40/validation_split.mat",
+    "source_sha256": "fee506dfb569225196c1a10306a23a8bd144e9f828a0ddc6b3439ebf07bde6ff",
+    "packaged_sha256": "fee506dfb569225196c1a10306a23a8bd144e9f828a0ddc6b3439ebf07bde6ff",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "reproducibility/coil_SR50_split.mat",
+    "source": "QT_BTNNR_coil_parameter_search_20261217/rate_validation/SR50/validation_split.mat",
+    "source_sha256": "e7258977ad5f49b91c1800e744950e017e11dbdc5609337dabaaa139e1b243df",
+    "packaged_sha256": "e7258977ad5f49b91c1800e744950e017e11dbdc5609337dabaaa139e1b243df",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/mechanism_ops.m",
+    "source": "R2_mechanism_20261208/mechanism_ops.m",
+    "source_sha256": "d227af66e00e51865598b595252e1e07db5774108fbec03e914b7102d0e607d3",
+    "packaged_sha256": "d227af66e00e51865598b595252e1e07db5774108fbec03e914b7102d0e607d3",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/fit_mechanism.m",
+    "source": "R2_mechanism_20261208/fit_mechanism.m",
+    "source_sha256": "93de6c3094dd900e3f89f5e1d0451435b7b5f7ff7c0a2e27e6ed4bdb65866786",
+    "packaged_sha256": "93de6c3094dd900e3f89f5e1d0451435b7b5f7ff7c0a2e27e6ed4bdb65866786",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/run_mechanism.m",
+    "source": "R2_mechanism_20261208/run_mechanism.m",
+    "source_sha256": "e00383535e708c86bc1487b7f5d7284b3c901023840449a99cc996a0d8403f4a",
+    "packaged_sha256": "539f63e32c01cabb8b70e831490466ce448b59c8cddc1e4e7eed80da1176fb41",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/controlled/run_color_basis.m",
+    "source": "R2_mechanism_20261208/run_color_basis.m",
+    "source_sha256": "30dfdc95118878ce1803bc6102b91283ad3cddf57871398fb685ab6d56f8dba2",
+    "packaged_sha256": "30dfdc95118878ce1803bc6102b91283ad3cddf57871398fb685ab6d56f8dba2",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/check_mechanism.m",
+    "source": "R2_mechanism_20261208/check_mechanism.m",
+    "source_sha256": "0f643594b261a023c66e336b06ea04c0d999f1b2ab1a119240150b7cd905e643",
+    "packaged_sha256": "0f643594b261a023c66e336b06ea04c0d999f1b2ab1a119240150b7cd905e643",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/check_color_rotation.m",
+    "source": "R2_mechanism_20261208/check_color_rotation.m",
+    "source_sha256": "304038b5142bc8396a35d54518f0161b9a9f5e1e11ce9919c1fe0cfe9df4784a",
+    "packaged_sha256": "304038b5142bc8396a35d54518f0161b9a9f5e1e11ce9919c1fe0cfe9df4784a",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/r2_block_ops.m",
+    "source": "R2_definition_aligned_20261207/r2_block_ops.m",
+    "source_sha256": "a008d2cec32c3dd9a1e8c2a1189bb60b0e2831442f586dff4b0f50211fc8359d",
+    "packaged_sha256": "90664b3e574d0270205ba8983c2c49a8bbcb1bc8538387e2addf6d368dc5be44",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/controlled/QT_BTNNR_defined.m",
+    "source": "R2_definition_aligned_20261207/QT_BTNNR_defined.m",
+    "source_sha256": "f4386c9288e0b333d3883e4214d2135e20d26fbc696939f32a4b33c2cf62edd5",
+    "packaged_sha256": "f4386c9288e0b333d3883e4214d2135e20d26fbc696939f32a4b33c2cf62edd5",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/controlled/r2_fft.m",
+    "source": "R2_numerical_experiments_20261207/r2_fft.m",
+    "source_sha256": "9470e8a073c9416a0ab386200863e495ec63a4988ac6dce44661a9c045a32831",
+    "packaged_sha256": "9470e8a073c9416a0ab386200863e495ec63a4988ac6dce44661a9c045a32831",
+    "modified_for_packaging": false
+  },
+  {
+    "file": "experiments/truncation/run_truncation_examples.m",
+    "source": "R2_truncation_examples_20261209/run_truncation_examples.m",
+    "source_sha256": "0bddeea9db70998b77ddecde8800200c7c9a973e427be26159ba5a7314bd0125",
+    "packaged_sha256": "076c9538b4ef38094e881b29de468326a6058ad1a7f4e2e1f66f643f22939969",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/theorem/run_theorem1_constructed.m",
+    "source": "QT_BTNNR_theorem1_constructed_20261215/run_theorem1_constructed.m",
+    "source_sha256": "3e1e6cb449735fe6eabedb1105e0373ac048b66a4aab43cadab7d5d23c5ab9ce",
+    "packaged_sha256": "05e81ac11df8a4f8b5f6126e68167bb923aff033d9aeaebce8f8d2e19995cffe",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/theorem/verify_operator_from_bcirc.m",
+    "source": "QT_BTNNR_theorem1_constructed_20261215/verify_operator_from_bcirc.m",
+    "source_sha256": "bdb707389d6f772237697f84476cf6f7669d549693c6f8db029de78ee24f797a",
+    "packaged_sha256": "4f31e98ae5173ba6afef87afd08750cd03c74515e53b157de00190ef0759a4ab",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/theorem/make_publication_figure.m",
+    "source": "QT_BTNNR_theorem1_constructed_20261215/make_publication_figure.m",
+    "source_sha256": "59bee77527aebdc34d4c7917cdcc42f291b595423ea3178e7010e30aca1caf6f",
+    "packaged_sha256": "0801ad9b5a584c50dfeeb9b723500de98e2f2c51996f1c65ce10cab54fb730d1",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/runtime/run_scaling.m",
+    "source": "QT_BTNNR_runtime_scaling_20261216/run_scaling.m",
+    "source_sha256": "85fa842dae9fd2c0d0792cd795617dbcde9f8f7491222808a37e50e5373ee728",
+    "packaged_sha256": "c48f9ec9fee62f9bd5e8c2df86c38ecdbb7426e13388193aad21f3a9daef731c",
+    "modified_for_packaging": true
+  },
+  {
+    "file": "experiments/runtime/make_scaling_figures.m",
+    "source": "QT_BTNNR_runtime_scaling_20261216/make_scaling_figures.m",
+    "source_sha256": "71ea57cdeb28c3f8962f9019d32dcbfe52e5a221b803f3177f29bc6081e9a403",
+    "packaged_sha256": "96de2c8796db63839a9670f15f928b9414d9ca86e711d5653326b7ec0b95d4b3",
+    "modified_for_packaging": true
+  }
+]
