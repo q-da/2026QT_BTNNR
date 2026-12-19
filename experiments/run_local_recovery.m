@@ -1,0 +1,3 @@
+function run_local_recovery
+setup_qtbtnnr;run_theorem1_constructed;verify_operator_from_bcirc;make_publication_figure;
+end
